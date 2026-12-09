@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4caf50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Círculo base -->
+  <circle cx="50" cy="50" r="45" fill="url(#grad1)" stroke="#1b5e20" stroke-width="2"/>
+  
+  <!-- Libro abierto -->
+  <path d="M25 35 L50 35 L50 65 L25 65 Z" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+  <path d="M50 35 L75 35 L75 65 L50 65 Z" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+  
+  <!-- Líneas del libro -->
+  <line x1="30" y1="42" x2="45" y2="42" stroke="#2e7d32" stroke-width="1"/>
+  <line x1="30" y1="47" x2="45" y2="47" stroke="#2e7d32" stroke-width="1"/>
+  <line x1="30" y1="52" x2="45" y2="52" stroke="#2e7d32" stroke-width="1"/>
+  <line x1="55" y1="42" x2="70" y2="42" stroke="#2e7d32" stroke-width="1"/>
+  <line x1="55" y1="47" x2="70" y2="47" stroke="#2e7d32" stroke-width="1"/>
+  <line x1="55" y1="52" x2="70" y2="52" stroke="#2e7d32" stroke-width="1"/>
+  
+  <!-- Estrella de excelencia -->
+  <path d="M50 15 L52 21 L58 21 L53 25 L55 31 L50 27 L45 31 L47 25 L42 21 L48 21 Z" fill="#ffffff" stroke="#2e7d32" stroke-width="1"/>
+  
+  <!-- Texto -->
+  <text x="50" y="80" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="8" font-weight="bold">AULA</text>
+  <text x="50" y="90" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="8" font-weight="bold">VIRTUAL</text>
+</svg>

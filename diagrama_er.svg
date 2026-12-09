@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .entity { fill: #e8f4f8; stroke: #2196f3; stroke-width: 2; }
+      .weak-entity { fill: #fff3e0; stroke: #ff9800; stroke-width: 2; }
+      .relationship { fill: #f3e5f5; stroke: #9c27b0; stroke-width: 2; }
+      .attribute { fill: #e8f5e8; stroke: #4caf50; stroke-width: 1; }
+      .text { font-family: Arial, sans-serif; font-size: 10px; text-anchor: middle; }
+      .title { font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; text-anchor: middle; }
+      .line { stroke: #333; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+  
+  <!-- Título -->
+  <text x="700" y="20" class="title" style="font-size: 16px;">MODELO ENTIDAD-RELACIÓN - AULA VIRTUAL</text>
+  
+  <!-- Entidades principales -->
+  
+  <!-- USUARIOS (centro) -->
+  <rect x="600" y="200" width="100" height="60" class="entity"/>
+  <text x="650" y="220" class="title">USUARIOS</text>
+  <text x="650" y="235" class="text">usuario_id (PK)</text>
+  <text x="650" y="245" class="text">dni, nombres</text>
+  <text x="650" y="255" class="text">correo, password</text>
+  
+  <!-- ROLES -->
+  <rect x="450" y="120" width="80" height="40" class="entity"/>
+  <text x="490" y="135" class="title">ROLES</text>
+  <text x="490" y="150" class="text">rol_id (PK)</text>
+  
+  <!-- ESTUDIANTES -->
+  <rect x="400" y="320" width="100" height="50" class="weak-entity"/>
+  <text x="450" y="335" class="title">ESTUDIANTES</text>
+  <text x="450" y="350" class="text">estudiante_id (PK,FK)</text>
+  <text x="450" y="360" class="text">fecha_nac, genero</text>
+  
+  <!-- DOCENTES -->
+  <rect x="800" y="320" width="100" height="50" class="weak-entity"/>
+  <text x="850" y="335" class="title">DOCENTES</text>
+  <text x="850" y="350" class="text">docente_id (PK,FK)</text>
+  <text x="850" y="360" class="text">especialidad</text>
+  
+  <!-- PSICOLOGOS -->
+  <rect x="950" y="400" width="100" height="40" class="weak-entity"/>
+  <text x="1000" y="415" class="title">PSICOLOGOS</text>
+  <text x="1000" y="430" class="text">psicologo_id (PK,FK)</text>
+  
+  <!-- GRADOS -->
+  <rect x="200" y="450" width="80" height="40" class="entity"/>
+  <text x="240" y="465" class="title">GRADOS</text>
+  <text x="240" y="480" class="text">grado_id (PK)</text>
+  
+  <!-- SECCIONES -->
+  <rect x="320" y="450" width="80" height="40" class="entity"/>
+  <text x="360" y="465" class="title">SECCIONES</text>
+  <text x="360" y="480" class="text">seccion_id (PK)</text>
+  
+  <!-- CURSOS -->
+  <rect x="50" y="300" width="80" height="40" class="entity"/>
+  <text x="90" y="315" class="title">CURSOS</text>
+  <text x="90" y="330" class="text">curso_id (PK)</text>
+  
+  <!-- CURSOSGRADOS -->
+  <polygon points="200,350 250,330 200,310 150,330" class="relationship"/>
+  <text x="200" y="335" class="title">CURSOS_GRADOS</text>
+  
+  <!-- ASIGNACIONDOCENTE -->
+  <polygon points="650,450 700,430 650,410 600,430" class="relationship"/>
+  <text x="650" y="435" class="title">ASIGNACION</text>
+  
+  <!-- AULAS -->
+  <rect x="1100" y="200" width="80" height="40" class="entity"/>
+  <text x="1140" y="215" class="title">AULAS</text>
+  <text x="1140" y="230" class="text">aula_id (PK)</text>
+  
+  <!-- HORARIOS -->
+  <rect x="750" y="500" width="100" height="50" class="entity"/>
+  <text x="800" y="515" class="title">HORARIOS</text>
+  <text x="800" y="530" class="text">horario_id (PK)</text>
+  <text x="800" y="540" class="text">dia, hora_inicio</text>
+  
+  <!-- ASISTENCIA -->
+  <rect x="300" y="580" width="100" height="50" class="entity"/>
+  <text x="350" y="595" class="title">ASISTENCIA</text>
+  <text x="350" y="610" class="text">asistencia_id (PK)</text>
+  <text x="350" y="620" class="text">fecha, estado</text>
+  
+  <!-- CALIFICACIONES -->
+  <rect x="500" y="580" width="100" height="50" class="entity"/>
+  <text x="550" y="595" class="title">CALIFICACIONES</text>
+  <text x="550" y="610" class="text">calificacion_id (PK)</text>
+  <text x="550" y="620" class="text">nota, tipo</text>
+  
+  <!-- TAREAS -->
+  <rect x="50" y="580" width="80" height="50" class="entity"/>
+  <text x="90" y="595" class="title">TAREAS</text>
+  <text x="90" y="610" class="text">tarea_id (PK)</text>
+  <text x="90" y="620" class="text">titulo</text>
+  
+  <!-- ENTREGASTAREAS -->
+  <polygon points="200,620 250,600 200,580 150,600" class="relationship"/>
+  <text x="200" y="605" class="title">ENTREGAS</text>
+  
+  <!-- SESIONESPSICOLOGICAS -->
+  <rect x="1050" y="500" width="120" height="50" class="entity"/>
+  <text x="1110" y="515" class="title">SESIONES_PSICO</text>
+  <text x="1110" y="530" class="text">sesion_id (PK)</text>
+  <text x="1110" y="540" class="text">fecha, tipo</text>
+  
+  <!-- DISPONIBILIDADPSICOLOGO -->
+  <rect x="950" y="300" width="120" height="40" class="entity"/>
+  <text x="1010" y="315" class="title">DISPONIBILIDAD</text>
+  <text x="1010" y="330" class="text">dia, hora</text>
+  
+  <!-- MENSAJES -->
+  <rect x="750" y="120" width="100" height="50" class="entity"/>
+  <text x="800" y="135" class="title">MENSAJES</text>
+  <text x="800" y="150" class="text">mensaje_id (PK)</text>
+  <text x="800" y="160" class="text">asunto, contenido</text>
+  
+  <!-- NOTIFICACIONES -->
+  <rect x="550" y="80" width="100" height="40" class="entity"/>
+  <text x="600" y="95" class="title">NOTIFICACIONES</text>
+  <text x="600" y="110" class="text">notificacion_id (PK)</text>
+  
+  <!-- EVENTOS -->
+  <rect x="900" y="80" width="80" height="40" class="entity"/>
+  <text x="940" y="95" class="title">EVENTOS</text>
+  <text x="940" y="110" class="text">evento_id (PK)</text>
+  
+  <!-- LOGS -->
+  <rect x="1200" y="300" width="80" height="40" class="entity"/>
+  <text x="1240" y="315" class="title">LOGS</text>
+  <text x="1240" y="330" class="text">log_id (PK)</text>
+  
+  <!-- Relaciones (líneas) -->
+  
+  <!-- USUARIOS a ROLES -->
+  <line x1="600" y1="220" x2="530" y2="150" class="line"/>
+  <text x="560" y="180" class="text">pertenece</text>
+  
+  <!-- USUARIOS a ESTUDIANTES -->
+  <line x1="600" y1="260" x2="500" y2="340" class="line"/>
+  <text x="545" y="300" class="text">es_un</text>
+  
+  <!-- USUARIOS a DOCENTES -->
+  <line x1="700" y1="260" x2="800" y2="340" class="line"/>
+  <text x="755" y="300" class="text">es_un</text>
+  
+  <!-- DOCENTES a PSICOLOGOS -->
+  <line x1="900" y1="345" x2="950" y2="420" class="line"/>
+  <text x="925" y="380" class="text">es_un</text>
+  
+  <!-- ESTUDIANTES a SECCIONES -->
+  <line x1="400" y1="360" x2="360" y2="450" class="line"/>
+  <text x="380" y="400" class="text">pertenece</text>
+  
+  <!-- SECCIONES a GRADOS -->
+  <line x1="320" y1="470" x2="280" y2="470" class="line"/>
+  <text x="300" y="485" class="text">tiene</text>
+  
+  <!-- CURSOS a CURSOSGRADOS -->
+  <line x1="130" y1="320" x2="150" y2="330" class="line"/>
+  
+  <!-- CURSOSGRADOS a GRADOS -->
+  <line x1="200" y1="350" x2="240" y2="400" class="line"/>
+  
+  <!-- ESTUDIANTES a ASISTENCIA -->
+  <line x1="450" y1="370" x2="350" y2="580" class="line"/>
+  <text x="400" y="470" class="text">tiene</text>
+  
+  <!-- ESTUDIANTES a CALIFICACIONES -->
+  <line x1="500" y1="370" x2="550" y2="580" class="line"/>
+  <text x="525" y="470" class="text">obtiene</text>
+  
+  <!-- TAREAS a ENTREGAS -->
+  <line x1="130" y1="605" x2="150" y2="605" class="line"/>
+  
+  <!-- ENTREGAS a ESTUDIANTES -->
+  <line x1="250" y1="605" x2="400" y2="370" class="line"/>
+  <text x="320" y="480" class="text">entrega</text>
+  
+  <!-- PSICOLOGOS a SESIONES -->
+  <line x1="1050" y1="425" x2="1110" y2="500" class="line"/>
+  <text x="1080" y="460" class="text">atiende</text>
+  
+  <!-- ESTUDIANTES a SESIONES -->
+  <line x1="500" y1="345" x2="1050" y2="525" class="line"/>
+  <text x="750" y="430" class="text">asiste</text>
+  
+  <!-- PSICOLOGOS a DISPONIBILIDAD -->
+  <line x1="1000" y1="400" x2="1010" y2="340" class="line"/>
+  <text x="1005" y="370" class="text">tiene</text>
+  
+  <!-- USUARIOS a MENSAJES (remitente) -->
+  <line x1="700" y1="200" x2="750" y2="145" class="line"/>
+  <text x="725" y="170" class="text">envía</text>
+  
+  <!-- USUARIOS a MENSAJES (destinatario) -->
+  <line x1="680" y1="200" x2="820" y2="170" class="line"/>
+  <text x="750" y="185" class="text">recibe</text>
+  
+  <!-- USUARIOS a NOTIFICACIONES -->
+  <line x1="650" y1="200" x2="600" y2="120" class="line"/>
+  <text x="625" y="160" class="text">recibe</text>
+  
+  <!-- USUARIOS a EVENTOS -->
+  <line x1="700" y1="200" x2="900" y2="120" class="line"/>
+  <text x="800" y="160" class="text">crea</text>
+  
+  <!-- USUARIOS a LOGS -->
+  <line x1="700" y1="230" x2="1200" y2="320" class="line"/>
+  <text x="950" y="275" class="text">genera</text>
+  
+  <!-- AULAS a HORARIOS -->
+  <line x1="1100" y1="240" x2="850" y2="500" class="line"/>
+  <text x="975" y="370" class="text">se_usa_en</text>
+  
+  <!-- AULAS a SESIONES -->
+  <line x1="1140" y1="240" x2="1110" y2="500" class="line"/>
+  <text x="1125" y="370" class="text">se_realiza_en</text>
+  
+  <!-- Cardinalidades -->
+  <text x="580" y="190" class="text">1</text>
+  <text x="510" y="160" class="text">N</text>
+  <text x="580" y="270" class="text">1</text>
+  <text x="480" y="330" class="text">1</text>
+  <text x="720" y="270" class="text">1</text>
+  <text x="820" y="330" class="text">1</text>
+  <text x="920" y="350" class="text">1</text>
+  <text x="970" y="410" class="text">1</text>
+  
+  <!-- Leyenda -->
+  <rect x="50" y="700" width="300" height="120" fill="none" stroke="#333" stroke-width="1"/>
+  <text x="200" y="720" class="title">LEYENDA</text>
+  
+  <rect x="70" y="730" width="40" height="15" class="entity"/>
+  <text x="120" y="742" class="text">Entidad</text>
+  
+  <rect x="70" y="750" width="40" height="15" class="weak-entity"/>
+  <text x="120" y="762" class="text">Entidad Débil</text>
+  
+  <polygon points="70,770 90,775 70,780 50,775" class="relationship"/>
+  <text x="120" y="778" class="text">Relación</text>
+  
+  <text x="70" y="800" class="text">PK = Clave Primaria</text>
+  <text x="70" y="812" class="text">FK = Clave Foránea</text>
+  
+</svg>
